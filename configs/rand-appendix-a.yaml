@@ -1,0 +1,155 @@
+version: rand-appendix-a-v1
+appendix_sha256: 8ec03c6095955927d0ef3fd7563397fd7fbe694f39bbebdd0326fc79ad8a5f7d
+categories:
+  Running Unauthorized Code:
+    page: 37
+    definition: Unauthorized execution arising from software vulnerabilities, distinguished by the availability of fixes and access to undisclosed flaws.
+  Compromising Existing Credentials:
+    page: 42
+    definition: Improper acquisition or use of credentials and permissions already recognized by the system.
+  Undermining the Access Control System Itself:
+    page: 47
+    definition: Weakening the mechanisms that enforce access, including their protocols, software, and underlying trust material.
+  Bypassing Primary Security System Altogether:
+    page: 50
+    definition: Exposure through inconsistent implementation, differently protected copies, or access paths outside the primary safeguards.
+  AI-Specific Attack Vectors:
+    page: 52
+    definition: Risks specific to the ML stack, model behavior, or the ML supply chain.
+  Nontrivial Access to Data or Networks:
+    page: 56
+    definition: Access outside ordinary connected network paths, including risks to isolated networks and information exposed by observation or interception.
+  Unauthorized Physical Access to Systems:
+    page: 59
+    definition: Risks involving physical proximity to or access to sensitive devices, at protected locations or elsewhere.
+  Supply Chain Attacks:
+    page: 63
+    definition: Exposure originating with outside products, incorporated components, or providers with access to the organization.
+  Human Intelligence:
+    page: 66
+    definition: Access through influence over people or institutions, including inducement, coercion, placement, or knowing cooperation.
+definitions:
+  '1':
+    page: 38
+    heading: Exploiting Vulnerabilities for Which a Patch Exists
+    definition: Known software flaws for which a working fix exists but is absent from the affected installation.
+  '2':
+    page: 39
+    heading: Exploiting Reported but Not (Fully) Patched Vulnerabilities
+    definition: Reported software flaws with no vendor fix or a fix that only partly resolves the issue.
+  '3':
+    page: 40
+    heading: Finding and Exploiting Individual Zero-Days
+    definition: Use of an individual flaw unknown to the vendor or broader security community, with no available patch.
+  '4':
+    page: 42
+    heading: Direct Access to Zero-Days at Scale
+    definition: Broad access to multiple undisclosed flaws, including through a well-resourced information security ecosystem. This differs from obtaining an individual zero-day.
+  '5':
+    page: 43
+    heading: Social Engineering
+    definition: Influencing authorized people to take actions that compromise credentials or grant improper access.
+  '6':
+    page: 44
+    heading: Password Brute-Forcing and Cracking
+    definition: Obtaining a valid password by guessing it or recovering it from password-derived data.
+  '7':
+    page: 45
+    heading: Exploitation of Exposed Credentials
+    definition: Use of credentials that are already exposed through user handling, system design, or a leak.
+  '8':
+    page: 46
+    heading: Expanding Illegitimate Access
+    definition: Extending existing unauthorized access by obtaining additional credentials or privileges.
+  '9':
+    page: 47
+    heading: Encryption/Authentication Vulnerabilities
+    definition: Weakness in the encryption or authentication scheme underlying an access-control system.
+  '10':
+    page: 49
+    heading: Code Vulnerabilities (in the Access Control System)
+    definition: Flaws in the software implementing the access-control system itself, including flaws outside the underlying cryptographic scheme.
+  '11':
+    page: 50
+    heading: Access to Secret Material Undermining a Protocol
+    definition: Compromise of a secret that undermines trust in a protocol or platform, including secrets held by a trusted third party.
+  '12':
+    page: 51
+    heading: Incorrect Configuration or Security Policy Implementation
+    definition: Unintended access due to a configuration mistake or a security policy that is defined but inadequately implemented.
+  '13':
+    page: 51
+    heading: Additional (Less Secure) Copies of Sensitive Data
+    definition: Exposure of secondary copies that are protected or monitored less closely than the main copy, including intentional and incidental copies.
+  '14':
+    page: 52
+    heading: Alternative (Less Secure) Authentication or Access Schemes
+    definition: Alternative authentication or access paths that may be less protected than the primary path. An alternative path is not inherently weaker.
+  '15':
+    page: 53
+    heading: Discovering Existing Vulnerabilities in the Machine Learning Stack
+    definition: Preexisting flaws in ML hardware or software that can affect models or their environment.
+  '16':
+    page: 53
+    heading: Intentional Machine Learning Supply Chain Compromise
+    definition: Deliberate compromise of elements of the ML supply chain, including hardware, software, data or the model itself.
+  '17':
+    page: 54
+    heading: Prompt-Triggered Code Execution
+    definition: Untrusted model inputs causing a code-enabled system to execute actions outside its intended restrictions.
+  '18':
+    page: 55
+    heading: Model Distillation
+    definition: Approximating a private model's behavior using its outputs without direct access to its original weights.
+  '19':
+    page: 56
+    heading: Digital Access to Air-Gapped Networks
+    definition: Unauthorized digital access or information transfer involving a network isolated from ordinary networking. Isolation is distinct from ruling out every transfer path.
+  '20':
+    page: 59
+    heading: Eavesdropping and Wiretaps
+    definition: Unauthorized observation or interception of communications or conversations that can reveal sensitive information.
+  '21':
+    page: 60
+    heading: Direct Physical Access to Sensitive Systems
+    definition: Unauthorized hands-on access to sensitive servers or devices at their protected location.
+  '22':
+    page: 60
+    heading: Malicious Placement of Portable Devices
+    definition: Deliberate introduction of an untrusted portable device into an organization, creating risk when it is used or connected.
+  '23':
+    page: 61
+    heading: Physical Access to Devices in Other Locations
+    definition: Unauthorized physical access to organization devices away from the main secured premises.
+  '24':
+    page: 64
+    heading: Services and Equipment the Organization Uses
+    definition: Compromise affecting externally supplied services or equipment relied on in the organization's operations.
+  '25':
+    page: 65
+    heading: Code and Infrastructure Incorporated into the Codebase
+    definition: Compromise reaching the organization through third-party code, dependencies, tooling or infrastructure incorporated into development.
+  '26':
+    page: 66
+    heading: Vendors with Access to Information
+    definition: Exposure through a vendor with legitimate access to the organization's sensitive information or systems, even if the vendor operates separately.
+  '27':
+    page: 67
+    heading: Bribes and Cooperation
+    definition: An individual is induced or voluntarily agrees to cooperate through a benefit, persuasion or shared motivation.
+  '28':
+    page: 68
+    heading: Extortion
+    definition: An individual is coerced into cooperating through threatened harm or other adverse consequences.
+  '29':
+    page: 68
+    heading: Candidate Placement
+    definition: An individual is deliberately positioned to obtain a role that gives access to sensitive information or systems.
+  '30':
+    page: 68
+    heading: Organizational Leverage Attacks
+    definition: Pressure or deception directed at the organization as an institution, such as through financial or legal leverage.
+  '31':
+    page: 69
+    heading: Organizationally Approved Access
+    definition: Access provided with the knowing cooperation or approval of organizational leadership, potentially without wider disclosure.

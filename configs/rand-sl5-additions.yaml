@@ -1,0 +1,23 @@
+version: rand-appendix-a-sl5-v1
+definitions:
+  - page: 48
+    heading: Intentional Backdoors in Algorithms, Protocols, or Products
+    definition: A deliberately introduced weakness that undermines the protections of an access-control algorithm, protocol, or product.
+  - page: 55
+    heading: Model Extraction
+    definition: Exposure of original model parameters through information revealed by the model's outputs. This differs from distillation, which approximates model behavior.
+  - page: 57
+    heading: Side-Channel Attacks
+    definition: Exposure of sensitive information through unintended observable effects of a system's operation, separate from its intended output.
+  - page: 61
+    heading: Evasion of Physical Access Control Systems
+    definition: Unauthorized physical access resulting from a failure of the controls that enforce or monitor entry to protected areas.
+  - page: 62
+    heading: Penetration of Physical Hardware Security
+    definition: Compromise of device-level physical protections intended to safeguard sensitive components or information.
+  - page: 63
+    heading: Armed Break-In
+    definition: Unauthorized entry to a protected facility through armed force, creating risk to assets held there.
+  - page: 63
+    heading: Military Takeover
+    definition: Loss of organizational control of a facility and its protected assets through military occupation or seizure.

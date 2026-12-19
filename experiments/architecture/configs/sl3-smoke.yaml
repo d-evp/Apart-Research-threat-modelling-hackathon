@@ -1,0 +1,17 @@
+provider:
+  endpoint: https://api.openai.com/v1/chat/completions
+  api_key_env: OPENAI_API_KEY
+  model: gpt-6.1-terra
+  timeout_seconds: 45
+  max_retries: 0
+  max_output_tokens: 1600
+  temperature: null
+  reasoning_effort: none
+  service_tier: default
+  concurrency: 1
+  context_window_tokens: 1050000
+  input_usd_per_million: '1.00'
+  output_usd_per_million: '5.00'
+  reservation_multiplier: '2.5'
+max_requests: 5
+max_reserved_cost_usd: '13.23'
